@@ -1,0 +1,228 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hospital Staff Duty Roster</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f6f9;
+transition:0.3s;
+}
+
+.dark{
+background:#1e1e1e;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+background:#0d6efd;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+margin:0;
+}
+
+nav button{
+padding:8px 15px;
+border:none;
+background:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* Dashboard */
+
+.container{
+padding:30px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.dark .card{
+background:#2c2c2c;
+}
+
+/* Form */
+
+.form-section{
+padding:30px;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button.submit{
+background:#0d6efd;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+border-radius:5px;
+cursor:pointer;
+}
+
+/* Table */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th,td{
+padding:12px;
+border-bottom:1px solid #ddd;
+text-align:center;
+}
+
+th{
+background:#0d6efd;
+color:white;
+}
+
+.dark table{
+background:#2c2c2c;
+}
+
+footer{
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h2>🏥 Hospital Staff Duty Roster</h2>
+<button onclick="toggleDark()">Dark Mode</button>
+</nav>
+
+<!-- Dashboard -->
+
+<div class="container">
+
+<div class="card">
+<h3>Add Staff</h3>
+<p>Add new hospital staff</p>
+</div>
+
+<div class="card">
+<h3>Modify Staff</h3>
+<p>Edit staff details</p>
+</div>
+
+<div class="card">
+<h3>Search Staff</h3>
+<p>Search by ID or name</p>
+</div>
+
+<div class="card">
+<h3>Remove Staff</h3>
+<p>Delete staff record</p>
+</div>
+
+</div>
+
+<!-- Add Staff Form -->
+
+<div class="form-section">
+
+<h2>Add Staff</h2>
+
+<form>
+
+<input type="number" placeholder="Enter Staff ID">
+
+<input type="text" placeholder="Enter Staff Name">
+
+<select>
+<option>Select Department</option>
+<option>OPD</option>
+<option>Emergency</option>
+<option>ICU</option>
+<option>Radiology</option>
+<option>Pathology</option>
+<option>Pharmacy</option>
+</select>
+
+<select>
+<option>Select Shift</option>
+<option>Morning</option>
+<option>Evening</option>
+<option>Night</option>
+</select>
+
+<button class="submit">Add Staff</button>
+
+</form>
+
+</div>
+
+<!-- Staff Table -->
+
+<div class="form-section">
+
+<h2>Staff Records</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Shift</th>
+</tr>
+
+<tr>
+<td>101</td>
+<td>Ravi</td>
+<td>ICU</td>
+<td>Morning</td>
+</tr>
+
+<tr>
+<td>102</td>
+<td>Sneha</td>
+<td>Emergency</td>
+<td>Night</td>
+</tr>
+
+<tr>
+<td>103</td>
+<td>Amit</td
+```
